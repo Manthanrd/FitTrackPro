@@ -1,0 +1,66 @@
+*{
+			margin:0;
+			padding:0;
+			box-sizing:border-box;
+		}
+		.head{
+			text-align:center;
+			padding:20px;
+		}
+		.cont{
+			padding:10px;
+			display:flex;
+			justify-content:space-around;
+		}
+			.card{
+				height:500px;
+				width:400px;
+				border:2px solid black;
+				border-radius: 10px;
+			}
+				img{
+					height:50%;
+					width:100%;
+					border-radius: 10px;
+					border-radius:10px 10px 0 0;
+				}
+				.text{
+					padding:10px;
+					background-color: rgb(255, 229, 249);
+					height:48%;
+				}
+				.grey{color:grey;}
+					.type{
+						display:flex;
+						gap:50%;
+						 
+					}
+    @media (max-width: 768px) {
+                .cont {
+                    flex-direction: column;   /* stack cards vertically */
+                    align-items: center;
+                    gap: 20px;                /* spacing between cards */
+                }
+
+                .card {
+                    width: 90%;               /* shrink to fit screen */
+                    height: auto;             /* let content decide height */
+                }
+
+                img {
+                    height: auto;             /* keep aspect ratio */
+                    max-height: 200px;        /* optional limit */
+                    width: 100%;
+                }
+
+                .type {
+                    flex-direction: column;   /* stack text vertically */
+                    gap: 5px;
+                }
+
+                .head {
+                    padding: 10px;
+                    font-size: 1.2rem;        /* scale down heading */
+                }
+                }
+                                
